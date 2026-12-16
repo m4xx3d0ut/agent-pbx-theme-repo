@@ -1,0 +1,16 @@
+{
+  "dark": false,
+  "palette": {
+    "primary": "#783747",
+    "secondary": "#684556",
+    "warning": "#84500d",
+    "error": "#9a3040",
+    "success": "#38634e",
+    "accent": "#8d4057",
+    "foreground": "#34242b",
+    "background": "#f9eee8",
+    "surface": "#fff7f0",
+    "panel": "#f0dfd8",
+    "boost": "#ecd1d2"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "agent-pbx.theme-catalog/v1",
+  "entries": [
+    {
+      "id": "rosecoloredglasses-light",
+      "name": "RoseColoredGlasses Light",
+      "description": "Warm paper, muted rose and sage.",
+      "file": "themes/rosecoloredglasses-light.json",
+      "sha256": "36870c157ba325f77b836619db2396cf62848b61e0302da849c78016704da894"
+    },
+    {
+      "id": "rosecoloredglasses-dark",
+      "name": "RoseColoredGlasses Dark",
+      "description": "Deep rosewood, blush and amber.",
+      "file": "themes/rosecoloredglasses-dark.json",
+      "sha256": "1ec54f909826cadd898065491b1173a83880abdab5a619e454ae29d4a3282780"
+    }
+  ]
+}
